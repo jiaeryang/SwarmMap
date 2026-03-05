@@ -1,4 +1,4 @@
-# SwarmMap
+# SwarmMap_demo
 
 [![Watch the video](https://i.imgur.com/TIw235B.jpeg)](https://youtu.be/CXOAqzn6szo)
 
